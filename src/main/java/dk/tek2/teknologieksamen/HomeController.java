@@ -13,6 +13,13 @@ public class HomeController {
 
     @GetMapping("/produkter")
     public String produkter() {
-        return "Computer, Mus, Tastatur";
+        return "Computer, Mus, Tastatur, Headset - Version 2";
     }
+
+    @GetMapping("/kontakt")
+    public String kontakt() {
+        return "Kontakt os på:mail";
+    }
+
+
 }
